@@ -1,4 +1,4 @@
-## # Welcome to the CloudFlexAlliance wiki!
+## Welcome to the CloudFlexAlliance wiki!
 
 As a not-for-profit industry body, the CloudFlex Alliance is dedicated to advocating for open and best-of-breed enterprise technology ecosystems. The alliance serves as a trusted source of knowledge and expertise, providing guidance, education, and support to the industry as a whole as organizations transition from legacy infrastructure to composable architectures.
 
